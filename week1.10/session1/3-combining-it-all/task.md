@@ -26,7 +26,7 @@ What is the average delivery fee across all our orders? Please round it to 2 dec
 Thanks!
 
 ---
-
+£2.37
 ### Email 2
 
 **From:** Customer Service Manager, Leeds Eats
@@ -50,6 +50,7 @@ Hi team,
 How many restaurants do we have for each type of cuisine? I want to see if we need more of any type.
 
 Thanks!
+
 
 ---
 
